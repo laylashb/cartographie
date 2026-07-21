@@ -1,0 +1,1 @@
+Bonjour S1, ceci est un message chiffré en mode HYBRIDE par S2.
